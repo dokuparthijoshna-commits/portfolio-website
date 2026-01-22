@@ -499,6 +499,7 @@ body {
 
 .skill-card-modern:hover {
   transform: translateY(-10px) scale(1.08);
+  background: linear-gradient(135deg, #0052d4, #4364f7, #6fb1fc);
  
 }
 
@@ -512,7 +513,7 @@ body {
 
 /* ========== SOFT SECTION BACKGROUND ========== */
 #skills {
-  background: linear-gradient(135deg, #f0f9ff, #eef2ff, #fdf4ff);
+  background: linear-gradient(135deg, #e7d5ed, #eef2ff, #90bee9);
 }
 
 /* ========== RESPONSIVE DESIGN ========== */
