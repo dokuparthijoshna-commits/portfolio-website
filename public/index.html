@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joshna Dokuparthi | Prtofolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="mediaqeuries.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <header>
+    <nav id="desktop-nav">
+      <div class="logo">JD</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <nav id="mobile-nav">
+      <div class="logo">JD</div>
+      <div class="hamburger-menu">
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div id="mobile-links">
+        <li><a href="#home" onclick="toggleMenu()">Home</a></li>
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+        <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+        <li><a href="#achievements" onclick="toggleMenu()">Achievements</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <!-- Scroll Down Indicator -->
+<a href="#about" class="scroll-indicator">
+  <span>Scroll Down</span>
+  <div class="scroll-arrow">↓</div>
+</a>
+
+    <div class="hero-content">
+      <p class="hero-sub">Hello, I'm</p>
+      <h1>Joshna <span>Dokuparthi</span></h1>
+      <p class="hero-role">Developer driven by AI | full-stack tech and problem solving.</p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank">LinkedIn</a>
+        <a href="https://github.com/dokuparthijoshna-commits" target="_blank">GitHub</a>
+        <a href="mailto:dokuparthijoshna@gmail.com">Email</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="container two">
+      <div class="card">
+        <h3>Profile</h3>
+        <p>
+          Motivated Artificial Intelligence & Machine Learning undergraduate with a strong interest in
+          software development and web technologies. Passionate about building intelligent systems and
+          creating clean, responsive, user-friendly interfaces. Eager to gain hands-on experience through
+          internships and real-world projects.
+        </p>
+      </div>
+
+
+      <div class="card">
+        <h3>Core Strengths</h3>
+        <ul>
+          <li>Problem Solving & Logical Thinking</li>
+          <li>Object-Oriented Programming</li>
+          <li>Team Collaboration</li>
+          <li>Continuous Learning Mindset</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+ <!-- ================= SKILLS ================= -->
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section alt">
+  <h2 class="section-title">Skills</h2>
+
+  <div class="skills-wrapper-modern">
+
+    <!-- FRONTEND -->
+    <div class="skills-category-modern">
+      <div class="skills-header">
+        🌐 <h3>Frontend</h3>
+      </div>
+
+      <div class="skills-grid-modern">
+        <div class="skill-card-modern">HTML</div>
+        <div class="skill-card-modern">CSS</div>
+        <div class="skill-card-modern">JavaScript</div>
+        <div class="skill-card-modern">React</div>
+      </div>
+    </div>
+
+    <!-- CODING -->
+    <div class="skills-category-modern">
+      <div class="skills-header">
+        💻 <h3>Coding</h3>
+      </div>
+
+      <div class="skills-grid-modern">
+        <div class="skill-card-modern">Python</div>
+        <div class="skill-card-modern">Java</div>
+        <div class="skill-card-modern">MySQL</div>
+      </div>
+    </div>
+
+    <!-- TOOLS -->
+    <div class="skills-category-modern">
+      <div class="skills-header">
+        🛠 <h3>Tools</h3>
+      </div>
+
+      <div class="skills-grid-modern">
+        <div class="skill-card-modern">Git</div>
+        <div class="skill-card-modern">GitHub</div>
+        <div class="skill-card-modern">VS Code</div>
+        <div class="skill-card-modern">Render</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+ 
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+
+
+      <div class="container two">
+        <div class="card project">
+          <img 
+    src="https://kanhasoft.com/blog/wp-content/uploads/2018/12/Travel-Application.png" 
+    alt="Traveler Safety Web Application" 
+    class="project-img"/>
+          <h3>Traveler Safety Web Application</h3>
+          <p>
+            Responsive web application designed to enhance tourist safety by providing emergency contact
+            numbers, nearby hospitals, police stations, and real-time location-based information.
+          </p>
+          <p><strong>Technologies:</strong> HTML, CSS, JavaScript, APIs</p>
+        </div>
+
+
+        <div class="card project">
+          <img 
+    src="collage_ass.jpeg" 
+    alt="College Assistant Web Application" 
+    class="project-img"/>
+          <h3>College Assistant Web Application</h3>
+          <p>
+            Web-based assistant that helps students access class schedules, exam timetables, announcements,
+            department details, and faculty contact information through a clean, structured interface.
+          </p>
+          <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Dialogflow, Firebase, GitHub, Render</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="section alt">
+      <h2 class="section-title">Education</h2>
+
+
+      <div class="container two">
+        <div class="card">
+          <h3>B.Tech AIML</h3>
+          <p>VNRVJIET, Hyderabad</p>
+          <p>Batch: 2024 2028</p>
+          <p>Current Year: 2nd Year</p>
+          <p><strong>CGPA:</strong> 9.0</p>
+        </div>
+
+
+        <div class="card">
+          <h3>Intermediate & SSC</h3>
+          <p>Intermediate Sri Chaitanya Junior College</p>
+          <p><strong>Percentage:</strong> 94%</p>
+          <p>SSC Sri Chaitanya School</p>
+          <p><strong>Percentage:</strong> 97%</p>
+        </div>
+      </div>
+    </section>
+    <!-- Achivements-->
+<section id="achievements" class="section alt">
+  <h2 class="section-title">🏆 Certifications & Achievements</h2>
+
+  <div class="achievements-grid">
+
+    <div class="achievement-card">
+      <h3>AI Ascend – The Agentic Era</h3>
+      <p>Certificate of Participation</p>
+      <span>ISTE VNRVJIET — Aug 2025</span>
+    </div>
+
+    <div class="achievement-card">
+      <h3>HackerRank C Certification</h3>
+      <p>Programming Certification</p>
+      <span>Sep 2025</span>
+    </div>
+
+    <div class="achievement-card">
+      <h3>ISTE Student Chapter</h3>e3vd
+      <p>Active Member</p>
+      <span>Technical Community</span>
+    </div>
+
+    <div class="achievement-card">
+      <h3>Smart India Hackathon</h3>
+      <p>Participant</p>
+      <span>National Level Hackathon</span>
+    </div>
+
+    <div class="achievement-card">
+      <h3>VJ Hackathon</h3>
+      <p>Participant</p>
+      <span>College Level Event</span>
+    </div>
+
+    <div class="achievement-card">
+      <h3>Competitive Coding</h3>
+      <p>Multiple Competitions</p>
+      <span>Technical & Coding Events</span>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-left">
+          <h1>
+            Let's <br />
+           connect<br />
+            Together.
+          </h1>
+
+          <p>
+            “I’m driven by learning, innovation, and meaningful connections. Let’s turn ideas into impact.”
+          </p>
+
+          <div class="contact-socials">
+            <a href="https://github.com/dokuparthijoshna-commits" target="_blank">
+              <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" />
+            </a>
+            <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank">
+              <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" />
+            </a>
+            <a href="mailto:dokuparthijoshna@gmail.com">
+              <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" />
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE FORM -->
+        <div class="contact-right">
+          <form>
+            <label>Your Name</label>
+            <input type="text" placeholder="Joshna Dokuparthi" required />
+
+            <label>Email Address</label>
+            <input type="email" placeholder="dokuparthijoshna@gmail.com" required />
+
+            <label>Message</label>
+            <textarea placeholder="Tell me about your project..." required></textarea>
+
+            <button type="submit">
+               Send Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+   <footer class="portfolio-footer">
+  <div class="footer-container">
+
+    <div class="footer-top">
+      <p>© 2026 Joshna Dokuparthi. All rights reserved.</p>
+
+      <div class="footer-icons">
+        <a href="https://github.com/dokuparthijoshna-commits" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:dokuparthijoshna@gmail.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <p class="footer-made">Made with <span>❤</span> using HTML, CSS & JavaScript</p>
+
+    <hr />
+
+    <p class="footer-tagline">
+      AIML Undergraduate • Full-Stack Development • Problem Solving • Software Engineering
+    </p>
+
+    <p class="footer-credit">Design & built by Joshna Dokuparthi</p>
+
+  </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>                               

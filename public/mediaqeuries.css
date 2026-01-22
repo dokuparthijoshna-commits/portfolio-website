@@ -1,0 +1,109 @@
+@media (max-width: 900px) {
+
+  #desktop-nav {
+    display: none;
+  }
+
+  #mobile-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+  }
+
+  #mobile-links {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 70px;
+    right: 10%;
+    width: 200px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border-radius: 10px;
+  }
+
+  #mobile-links li {
+    list-style: none;
+  }
+
+  #mobile-links a {
+    display: block;
+    padding: 15px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #eee;
+  }
+
+  .container.two,
+  .container.three {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .contact-left p {
+    margin: auto;
+  }
+
+  .contact-socials {
+    justify-content: center;
+  }
+
+  .status-box {
+    margin: auto;
+  }
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+}
+/* ================= SKILLS RESPONSIVE ================= */
+
+@media (max-width: 700px) {
+  .skills-header {
+    font-size: 1.3rem;
+    justify-content: center;
+  }
+
+  .skills-grid-modern {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+
+  .skill-card-modern {
+    font-size: 0.95rem;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .skills-grid-modern {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .achievement-card {
+    text-align: center;
+  }
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .portfolio-footer {
+    padding: 25px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
