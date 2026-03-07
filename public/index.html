@@ -1,345 +1,545 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Joshna Dokuparthi | Prtofolio</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="mediaqeuries.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Joshna Dokuparthi | AI/ML Developer</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="mediaqueries.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
 </head>
-
 <body>
-  <!-- ================= NAVBAR ================= -->
-  <header>
-    <nav id="desktop-nav">
-      <div class="logo">JD</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <nav id="mobile-nav">
-      <div class="logo">JD</div>
-      <div class="hamburger-menu">
-      <div class="hamburger" onclick="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
+
+<!-- ══════════════════════════════════════════
+     CURSOR
+══════════════════════════════════════════ -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+<header id="navbar">
+  <nav class="nav-inner">
+    <div class="logo gradient-text">JD</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"         class="nav-link active">Home</a></li>
+      <li><a href="#about"        class="nav-link">About</a></li>
+      <li><a href="#skills"       class="nav-link">Skills</a></li>
+      <li><a href="#projects"     class="nav-link">Projects</a></li>
+      <li><a href="#experience"   class="nav-link">Experience</a></li>
+      <li><a href="#education"    class="nav-link">Education</a></li>
+      <li><a href="#achievements" class="nav-link">Achievements</a></li>
+      <li><a href="#contact"      class="nav-link">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile drawer -->
+<div class="mobile-drawer" id="mobileDrawer">
+  <ul>
+    <li><a href="#home"         onclick="closeDrawer()">Home</a></li>
+    <li><a href="#about"        onclick="closeDrawer()">About</a></li>
+    <li><a href="#skills"       onclick="closeDrawer()">Skills</a></li>
+    <li><a href="#projects"     onclick="closeDrawer()">Projects</a></li>
+    <li><a href="#experience"   onclick="closeDrawer()">Experience</a></li>
+    <li><a href="#education"    onclick="closeDrawer()">Education</a></li>
+    <li><a href="#achievements" onclick="closeDrawer()">Achievements</a></li>
+    <li><a href="#contact"      onclick="closeDrawer()">Contact</a></li>
+  </ul>
+</div>
+<div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section id="home" class="hero">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="hero-grid-bg"></div>
+
+  <div class="hero-inner">
+    <!-- Left -->
+    <div class="hero-text">
+      <div class="hero-badge anim-fade-in d1">
+        <span class="pulse-dot"></span>
+        <span class="mono">AVAILABLE FOR INTERNSHIPS</span>
       </div>
-      <div id="mobile-links">
-        <li><a href="#home" onclick="toggleMenu()">Home</a></li>
-        <li><a href="#about" onclick="toggleMenu()">About</a></li>
-        <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
-        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-        <li><a href="#education" onclick="toggleMenu()">Education</a></li>
-        <li><a href="#achievements" onclick="toggleMenu()">Achievements</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-      </div>
-      </div>
-    </nav>
-  </header>
 
+      <h1 class="hero-title anim-fade-up d2">
+        <span class="name-line">Joshna</span>
+        <span class="name-line gradient-text">Dokuparthi</span>
+      </h1>
 
-  <!-- ================= HERO ================= -->
-   <main>
-  <section id="home" class="hero">
-    <!-- Scroll Down Indicator -->
-<a href="#about" class="scroll-indicator">
-  <span>Scroll Down</span>
-  <div class="scroll-arrow">↓</div>
-</a>
-
-    <div class="hero-content">
-      <p class="hero-sub">Hello, I'm</p>
-      <h1>Joshna <span>Dokuparthi</span></h1>
-      <p class="hero-role">Developer driven by AI | full-stack tech and problem solving.</p>
-
-      <div class="hero-buttons">
-        <a href="#projects" class="btn primary">View Projects</a>
-        <a href="#contact" class="btn secondary">Contact Me</a>
+      <div class="typing-row anim-fade-up d3">
+        <span class="typed-text" id="typedText"></span>
+        <span class="typed-cursor">|</span>
       </div>
 
-      <div class="socials">
-        <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank">LinkedIn</a>
-        <a href="https://github.com/dokuparthijoshna-commits" target="_blank">GitHub</a>
-        <a href="mailto:dokuparthijoshna@gmail.com">Email</a>
+      <p class="hero-desc anim-fade-up d4">
+        Motivated <strong>AI & ML undergraduate</strong> passionate about building intelligent systems and clean, responsive full-stack solutions. Turning ideas into impactful products.
+      </p>
+
+      <div class="hero-actions anim-fade-up d5">
+        <a href="#projects" class="btn-primary"><i class="fa-solid fa-rocket"></i> View Projects</a>
+        <a href="#contact"  class="btn-outline"><i class="fa-solid fa-paper-plane"></i> Get In Touch</a>
+      </div>
+
+      <div class="hero-socials anim-fade-up d6">
+        <a href="https://github.com/dokuparthijoshna-commits" target="_blank" title="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank" title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:dokuparthijoshna@gmail.com" title="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
       </div>
     </div>
-  </section>
-  <section id="about" class="section">
-    <h2 class="section-title">About Me</h2>
-    <div class="container two">
-      <div class="card">
+
+    <!-- Right -->
+    <div class="hero-card-col anim-scale-in d3">
+      <div class="avatar-card glass float-anim">
+        <div class="avatar-circle">JD</div>
+        <div class="avatar-name">Joshna Dokuparthi</div>
+        <div class="avatar-sub mono">B.Tech AIML · VNRVJIET</div>
+      </div>
+      <div class="stat-card glass card-hover">
+        <span class="stat-icon">⭐</span>
+        <div><div class="stat-val">9.0</div><div class="stat-lbl mono">CGPA</div></div>
+      </div>
+      <div class="stat-card glass card-hover">
+        <span class="stat-icon">🚀</span>
+        <div><div class="stat-val">2+</div><div class="stat-lbl mono">Projects</div></div>
+      </div>
+      <div class="stat-card glass card-hover">
+        <span class="stat-icon">🏆</span>
+        <div><div class="stat-val">2+</div><div class="stat-lbl mono">Hackathons</div></div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-down float-anim">
+    <span class="mono">SCROLL</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ══════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════ -->
+<section id="about" class="section alt-bg">
+  <div class="container">
+    <div class="section-label mono"><span>01</span> About Me</div>
+    <h2 class="section-title">Who I <span class="gradient-text">Am</span></h2>
+
+    <div class="about-grid">
+      <div class="glass card-hover reveal" data-dir="left">
+        <div class="card-icon" style="--ic:#2dd4bf">
+          <i class="fa-solid fa-user"></i>
+        </div>
         <h3>Profile</h3>
         <p>
-          Motivated Artificial Intelligence & Machine Learning undergraduate with a strong interest in
-          software development and web technologies. Passionate about building intelligent systems and
-          creating clean, responsive, user-friendly interfaces. Eager to gain hands-on experience through
-          internships and real-world projects.
+          Motivated AI & ML undergraduate with a strong passion for software development and web technologies.
+          I love building intelligent systems and creating clean, responsive, user-friendly interfaces.
+          Driven by curiosity and a continuous learning mindset, I'm eager to gain hands-on experience
+          through internships and real-world projects.
         </p>
       </div>
 
-
-      <div class="card">
+      <div class="glass card-hover reveal" data-dir="right">
+        <div class="card-icon" style="--ic:#a78bfa">
+          <i class="fa-solid fa-bolt"></i>
+        </div>
         <h3>Core Strengths</h3>
-        <ul>
-          <li>Problem Solving & Logical Thinking</li>
-          <li>Object-Oriented Programming</li>
-          <li>Team Collaboration</li>
-          <li>Continuous Learning Mindset</li>
+        <ul class="check-list">
+          <li><i class="fa-solid fa-circle-check" style="color:#2dd4bf"></i> Problem Solving &amp; Logical Thinking</li>
+          <li><i class="fa-solid fa-circle-check" style="color:#2dd4bf"></i> Object-Oriented Programming</li>
+          <li><i class="fa-solid fa-circle-check" style="color:#2dd4bf"></i> Team Collaboration</li>
+          <li><i class="fa-solid fa-circle-check" style="color:#2dd4bf"></i> Continuous Learning Mindset</li>
+          <li><i class="fa-solid fa-circle-check" style="color:#2dd4bf"></i> AI/ML Concepts &amp; Applications</li>
+          <li><i class="fa-solid fa-circle-check" style="color:#2dd4bf"></i> Full-Stack Web Development</li>
         </ul>
       </div>
     </div>
-  </section>
- <!-- ================= SKILLS ================= -->
-<!-- ================= SKILLS ================= -->
-<section id="skills" class="section alt">
-  <h2 class="section-title">Skills</h2>
-
-  <div class="skills-wrapper-modern">
-
-    <!-- FRONTEND -->
-    <div class="skills-category-modern">
-      <div class="skills-header">
-        🌐 <h3>Frontend</h3>
-      </div>
-
-      <div class="skills-grid-modern">
-        <div class="skill-card-modern">HTML</div>
-        <div class="skill-card-modern">CSS</div>
-        <div class="skill-card-modern">JavaScript</div>
-        <div class="skill-card-modern">React</div>
-      </div>
-    </div>
-
-    <!-- CODING -->
-    <div class="skills-category-modern">
-      <div class="skills-header">
-        💻 <h3>Coding</h3>
-      </div>
-
-      <div class="skills-grid-modern">
-        <div class="skill-card-modern">Python</div>
-        <div class="skill-card-modern">Java</div>
-        <div class="skill-card-modern">MySQL</div>
-      </div>
-    </div>
-
-    <!-- TOOLS -->
-    <div class="skills-category-modern">
-      <div class="skills-header">
-        🛠 <h3>Tools</h3>
-      </div>
-
-      <div class="skills-grid-modern">
-        <div class="skill-card-modern">Git</div>
-        <div class="skill-card-modern">GitHub</div>
-        <div class="skill-card-modern">VS Code</div>
-        <div class="skill-card-modern">Render</div>
-      </div>
-    </div>
-
   </div>
 </section>
 
- 
-  <!-- ================= ABOUT ================= -->
-  <section id="about" class="section">
-    <section id="projects" class="section">
-      <h2 class="section-title">Projects</h2>
+<!-- ══════════════════════════════════════════
+     SKILLS
+══════════════════════════════════════════ -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="section-label mono"><span>02</span> Tech Stack</div>
+    <h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2>
 
+    <div class="skills-grid">
 
-      <div class="container two">
-        <div class="card project">
-          <img 
-    src="https://kanhasoft.com/blog/wp-content/uploads/2018/12/Travel-Application.png" 
-    alt="Traveler Safety Web Application" 
-    class="project-img"/>
-          <h3>Traveler Safety Web Application</h3>
-          <p>
-            Responsive web application designed to enhance tourist safety by providing emergency contact
-            numbers, nearby hospitals, police stations, and real-time location-based information.
-          </p>
-          <p><strong>Technologies:</strong> HTML, CSS, JavaScript, APIs</p>
+      <!-- Frontend -->
+      <div class="skill-group glass card-hover reveal">
+        <div class="skill-group-head">
+          <div class="card-icon" style="--ic:#2dd4bf"><i class="fa-solid fa-globe"></i></div>
+          <h3>Frontend</h3>
         </div>
-
-
-        <div class="card project">
-          <img 
-    src="collage_ass.jpeg" 
-    alt="College Assistant Web Application" 
-    class="project-img"/>
-          <h3>College Assistant Web Application</h3>
-          <p>
-            Web-based assistant that helps students access class schedules, exam timetables, announcements,
-            department details, and faculty contact information through a clean, structured interface.
-          </p>
-          <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Dialogflow, Firebase, GitHub, Render</p>
+        <div class="skill-bars">
+          <div class="skill-bar-item"><div class="sb-label"><span>HTML5</span><span class="mono teal">90%</span></div><div class="sb-track"><div class="sb-fill teal-grad" data-w="90"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>CSS3</span><span class="mono teal">85%</span></div><div class="sb-track"><div class="sb-fill teal-grad" data-w="85"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>JavaScript</span><span class="mono teal">80%</span></div><div class="sb-track"><div class="sb-fill teal-grad" data-w="80"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>React</span><span class="mono teal">75%</span></div><div class="sb-track"><div class="sb-fill teal-grad" data-w="75"></div></div></div>
         </div>
       </div>
-    </section>
 
-
-    <!-- ================= EDUCATION ================= -->
-    <section id="education" class="section alt">
-      <h2 class="section-title">Education</h2>
-
-
-      <div class="container two">
-        <div class="card">
-          <h3>B.Tech AIML</h3>
-          <p>VNRVJIET, Hyderabad</p>
-          <p>Batch: 2024 2028</p>
-          <p>Current Year: 2nd Year</p>
-          <p><strong>CGPA:</strong> 9.0</p>
+      <!-- Backend & DB -->
+      <div class="skill-group glass card-hover reveal">
+        <div class="skill-group-head">
+          <div class="card-icon" style="--ic:#a78bfa"><i class="fa-solid fa-database"></i></div>
+          <h3>Backend &amp; DB</h3>
         </div>
-
-
-        <div class="card">
-          <h3>Intermediate & SSC</h3>
-          <p>Intermediate Sri Chaitanya Junior College</p>
-          <p><strong>Percentage:</strong> 94%</p>
-          <p>SSC Sri Chaitanya School</p>
-          <p><strong>Percentage:</strong> 97%</p>
+        <div class="skill-bars">
+          <div class="skill-bar-item"><div class="sb-label"><span>Python</span><span class="mono violet">85%</span></div><div class="sb-track"><div class="sb-fill violet-grad" data-w="85"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>Java</span><span class="mono violet">75%</span></div><div class="sb-track"><div class="sb-fill violet-grad" data-w="75"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>MySQL</span><span class="mono violet">80%</span></div><div class="sb-track"><div class="sb-fill violet-grad" data-w="80"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>Firebase</span><span class="mono violet">70%</span></div><div class="sb-track"><div class="sb-fill violet-grad" data-w="70"></div></div></div>
         </div>
       </div>
-    </section>
-    <!-- Achivements-->
-<section id="achievements" class="section alt">
-  <h2 class="section-title">🏆 Certifications & Achievements</h2>
 
-  <div class="achievements-grid">
+      <!-- Tools -->
+      <div class="skill-group glass card-hover reveal">
+        <div class="skill-group-head">
+          <div class="card-icon" style="--ic:#fb7185"><i class="fa-solid fa-terminal"></i></div>
+          <h3>Tools</h3>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item"><div class="sb-label"><span>Git</span><span class="mono rose">85%</span></div><div class="sb-track"><div class="sb-fill rose-grad" data-w="85"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>GitHub</span><span class="mono rose">88%</span></div><div class="sb-track"><div class="sb-fill rose-grad" data-w="88"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>VS Code</span><span class="mono rose">92%</span></div><div class="sb-track"><div class="sb-fill rose-grad" data-w="92"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>Render</span><span class="mono rose">72%</span></div><div class="sb-track"><div class="sb-fill rose-grad" data-w="72"></div></div></div>
+        </div>
+      </div>
 
-    <div class="achievement-card">
-      <h3>AI Ascend – The Agentic Era</h3>
-      <p>Certificate of Participation</p>
-      <span>ISTE VNRVJIET — Aug 2025</span>
+      <!-- AI/ML -->
+      <div class="skill-group glass card-hover reveal">
+        <div class="skill-group-head">
+          <div class="card-icon" style="--ic:#fbbf24"><i class="fa-solid fa-microchip"></i></div>
+          <h3>AI / ML</h3>
+        </div>
+        <div class="skill-bars">
+          <div class="skill-bar-item"><div class="sb-label"><span>Dialogflow</span><span class="mono gold">70%</span></div><div class="sb-track"><div class="sb-fill gold-grad" data-w="70"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>ML Concepts</span><span class="mono gold">75%</span></div><div class="sb-track"><div class="sb-fill gold-grad" data-w="75"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>Data Analysis</span><span class="mono gold">68%</span></div><div class="sb-track"><div class="sb-fill gold-grad" data-w="68"></div></div></div>
+          <div class="skill-bar-item"><div class="sb-label"><span>NLP Basics</span><span class="mono gold">65%</span></div><div class="sb-track"><div class="sb-fill gold-grad" data-w="65"></div></div></div>
+        </div>
+      </div>
+
     </div>
-
-    <div class="achievement-card">
-      <h3>HackerRank C Certification</h3>
-      <p>Programming Certification</p>
-      <span>Sep 2025</span>
-    </div>
-
-    <div class="achievement-card">
-      <h3>ISTE Student Chapter</h3>e3vd
-      <p>Active Member</p>
-      <span>Technical Community</span>
-    </div>
-
-    <div class="achievement-card">
-      <h3>Smart India Hackathon</h3>
-      <p>Participant</p>
-      <span>National Level Hackathon</span>
-    </div>
-
-    <div class="achievement-card">
-      <h3>VJ Hackathon</h3>
-      <p>Participant</p>
-      <span>College Level Event</span>
-    </div>
-
-    <div class="achievement-card">
-      <h3>Competitive Coding</h3>
-      <p>Multiple Competitions</p>
-      <span>Technical & Coding Events</span>
-    </div>
-
   </div>
 </section>
 
+<!-- ══════════════════════════════════════════
+     PROJECTS
+══════════════════════════════════════════ -->
+<section id="projects" class="section alt-bg">
+  <div class="container">
+    <div class="section-label mono"><span>03</span> Projects</div>
+    <div class="projects-header">
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="filter-btns" id="filterBtns">
+        <button class="filter-btn active" data-filter="All">All</button>
+        <button class="filter-btn" data-filter="Web">Web</button>
+        <button class="filter-btn" data-filter="AI">AI</button>
+      </div>
+    </div>
 
-    <!-- ================= CONTACT ================= -->
-    <section id="contact" class="contact-section">
-      <div class="contact-container">
+    <div class="projects-grid" id="projectsGrid">
 
-        <!-- LEFT SIDE -->
-        <div class="contact-left">
-          <h1>
-            Let's <br />
-           connect<br />
-            Together.
-          </h1>
-
-          <p>
-            “I’m driven by learning, innovation, and meaningful connections. Let’s turn ideas into impact.”
-          </p>
-
-          <div class="contact-socials">
-            <a href="https://github.com/dokuparthijoshna-commits" target="_blank">
-              <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" />
-            </a>
-            <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank">
-              <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" />
-            </a>
-            <a href="mailto:dokuparthijoshna@gmail.com">
-              <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" />
-            </a>
+      <div class="project-card glass card-hover reveal" data-cat="Web">
+        <div class="project-img-wrap">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&q=75&auto=format" alt="Traveler Safety"/>
+          <div class="project-overlay"></div>
+          <span class="project-cat-badge mono">WEB</span>
+        </div>
+        <div class="project-body">
+          <h3>Traveler Safety Web App</h3>
+          <p>Responsive application enhancing tourist safety with emergency contacts, nearby hospitals, police stations, and real-time location-based information.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>APIs</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="proj-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
           </div>
         </div>
-
-        <!-- RIGHT SIDE FORM -->
-        <div class="contact-right">
-          <form>
-            <label>Your Name</label>
-            <input type="text" placeholder="Joshna Dokuparthi" required />
-
-            <label>Email Address</label>
-            <input type="email" placeholder="dokuparthijoshna@gmail.com" required />
-
-            <label>Message</label>
-            <textarea placeholder="Tell me about your project..." required></textarea>
-
-            <button type="submit">
-               Send Message
-            </button>
-          </form>
-        </div>
-
       </div>
-    </section>
-</main>
-    <!-- ================= FOOTER ================= -->
-   <footer class="portfolio-footer">
-  <div class="footer-container">
 
-    <div class="footer-top">
-      <p>© 2026 Joshna Dokuparthi. All rights reserved.</p>
+      <div class="project-card glass card-hover reveal" data-cat="AI">
+        <div class="project-img-wrap">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&q=75&auto=format" alt="College Assistant"/>
+          <div class="project-overlay"></div>
+          <span class="project-cat-badge mono" style="color:#a78bfa;border-color:rgba(167,139,250,.35)">AI</span>
+        </div>
+        <div class="project-body">
+          <h3>College Assistant Web App</h3>
+          <p>AI-powered chatbot helping students access schedules, timetables, announcements, department details and faculty contacts through a conversational interface.</p>
+          <div class="project-tech">
+            <span>JavaScript</span><span>Dialogflow</span><span>Firebase</span><span>Render</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#" class="proj-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+          </div>
+        </div>
+      </div>
 
-      <div class="footer-icons">
-        <a href="https://github.com/dokuparthijoshna-commits" target="_blank">
-          <i class="fab fa-github"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank">
-          <i class="fab fa-linkedin"></i>
-        </a>
-        <a href="mailto:dokuparthijoshna@gmail.com">
-          <i class="fas fa-envelope"></i>
-        </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     EXPERIENCE
+══════════════════════════════════════════ -->
+<section id="experience" class="section">
+  <div class="container">
+    <div class="section-label mono"><span>04</span> Experience</div>
+    <h2 class="section-title">My <span class="gradient-text">Journey</span></h2>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal" data-dir="left">
+        <div class="tl-dot" style="background:#2dd4bf;box-shadow:0 0 0 4px rgba(45,212,191,.2)"></div>
+        <div class="tl-line"></div>
+        <div class="tl-card glass card-hover">
+          <div class="tl-card-head">
+            <div>
+              <div class="tl-role"><i class="fa-solid fa-users" style="color:#2dd4bf"></i> ISTE Student Chapter — Active Member</div>
+              <div class="tl-org"><i class="fa-solid fa-location-dot"></i> VNR VJIET, Hyderabad</div>
+            </div>
+            <span class="tl-period mono" style="--tc:#2dd4bf">2024 – Present</span>
+          </div>
+          <ul class="tl-points">
+            <li><i class="fa-solid fa-arrow-right" style="color:#2dd4bf"></i> Active participant in technical workshops and seminars</li>
+            <li><i class="fa-solid fa-arrow-right" style="color:#2dd4bf"></i> Collaborated on community-driven coding challenges</li>
+            <li><i class="fa-solid fa-arrow-right" style="color:#2dd4bf"></i> Networked with industry professionals at ISTE events</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal" data-dir="right">
+        <div class="tl-dot" style="background:#a78bfa;box-shadow:0 0 0 4px rgba(167,139,250,.2)"></div>
+        <div class="tl-card glass card-hover">
+          <div class="tl-card-head">
+            <div>
+              <div class="tl-role"><i class="fa-solid fa-code" style="color:#a78bfa"></i> Competitive Coding Enthusiast</div>
+              <div class="tl-org"><i class="fa-solid fa-location-dot"></i> Online Platforms</div>
+            </div>
+            <span class="tl-period mono" style="--tc:#a78bfa">2023 – Present</span>
+          </div>
+          <ul class="tl-points">
+            <li><i class="fa-solid fa-arrow-right" style="color:#a78bfa"></i> Solved 100+ problems across HackerRank and other platforms</li>
+            <li><i class="fa-solid fa-arrow-right" style="color:#a78bfa"></i> HackerRank C Certification (Sept 2025)</li>
+            <li><i class="fa-solid fa-arrow-right" style="color:#a78bfa"></i> Participated in multiple inter-college coding contests</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     EDUCATION
+══════════════════════════════════════════ -->
+<section id="education" class="section alt-bg">
+  <div class="container">
+    <div class="section-label mono"><span>05</span> Education</div>
+    <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+
+    <div class="edu-grid">
+
+      <div class="edu-card glass card-hover reveal" data-dir="up">
+        <div class="edu-top-bar" style="background:linear-gradient(90deg,#2dd4bf,rgba(45,212,191,.2))"></div>
+        <div class="edu-icon">🎓</div>
+        <h3>B.Tech — AI &amp; Machine Learning</h3>
+        <p class="edu-inst" style="color:#2dd4bf">VNR VJIET, Hyderabad</p>
+        <div class="edu-meta">
+          <span class="mono">Batch: 2024–2028</span>
+          <span class="mono">2nd Year</span>
+        </div>
+        <span class="edu-badge" style="--bc:#2dd4bf">CGPA: 9.0</span>
+      </div>
+
+      <div class="edu-card glass card-hover reveal" data-dir="up" style="--delay:.12s">
+        <div class="edu-top-bar" style="background:linear-gradient(90deg,#a78bfa,rgba(167,139,250,.2))"></div>
+        <div class="edu-icon">📚</div>
+        <h3>Intermediate (MPC)</h3>
+        <p class="edu-inst" style="color:#a78bfa">Sri Chaitanya Junior College</p>
+        <div class="edu-meta">
+          <span class="mono">2022 – 2024</span>
+        </div>
+        <span class="edu-badge" style="--bc:#a78bfa">94%</span>
+      </div>
+
+      <div class="edu-card glass card-hover reveal" data-dir="up" style="--delay:.24s">
+        <div class="edu-top-bar" style="background:linear-gradient(90deg,#fb7185,rgba(251,113,133,.2))"></div>
+        <div class="edu-icon">🏫</div>
+        <h3>Secondary School (SSC)</h3>
+        <p class="edu-inst" style="color:#fb7185">Sri Chaitanya School</p>
+        <div class="edu-meta">
+          <span class="mono">2022</span>
+        </div>
+        <span class="edu-badge" style="--bc:#fb7185">97%</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     ACHIEVEMENTS
+══════════════════════════════════════════ -->
+<section id="achievements" class="section">
+  <div class="container">
+    <div class="section-label mono"><span>06</span> Achievements</div>
+    <h2 class="section-title">Certs &amp; <span class="gradient-text">Achievements</span></h2>
+
+    <div class="ach-grid">
+      <div class="ach-card glass card-hover reveal" style="--ac:#2dd4bf">
+        <div class="ach-emoji">🤖</div>
+        <h3>AI Ascend – Agentic Era</h3>
+        <p>Certificate of Participation</p>
+        <div class="ach-foot"><span class="mono" style="color:#2dd4bf">ISTE VNRVJIET</span><span class="mono muted">Aug 2025</span></div>
+      </div>
+      <div class="ach-card glass card-hover reveal" style="--ac:#a78bfa;--delay:.08s">
+        <div class="ach-emoji">🏅</div>
+        <h3>HackerRank C Certification</h3>
+        <p>Programming Certification</p>
+        <div class="ach-foot"><span class="mono" style="color:#a78bfa">HackerRank</span><span class="mono muted">Sep 2025</span></div>
+      </div>
+      <div class="ach-card glass card-hover reveal" style="--ac:#fb7185;--delay:.16s">
+        <div class="ach-emoji">🇮🇳</div>
+        <h3>Smart India Hackathon</h3>
+        <p>National Level Participant</p>
+        <div class="ach-foot"><span class="mono" style="color:#fb7185">SIH</span><span class="mono muted">2024</span></div>
+      </div>
+      <div class="ach-card glass card-hover reveal" style="--ac:#fbbf24;--delay:.24s">
+        <div class="ach-emoji">⚡</div>
+        <h3>VJ Hackathon</h3>
+        <p>College Level Participant</p>
+        <div class="ach-foot"><span class="mono" style="color:#fbbf24">VNRVJIET</span><span class="mono muted">2024</span></div>
+      </div>
+      <div class="ach-card glass card-hover reveal" style="--ac:#34d399;--delay:.32s">
+        <div class="ach-emoji">🔗</div>
+        <h3>ISTE Member</h3>
+        <p>Active Technical Community</p>
+        <div class="ach-foot"><span class="mono" style="color:#34d399">ISTE Chapter</span><span class="mono muted">Ongoing</span></div>
+      </div>
+      <div class="ach-card glass card-hover reveal" style="--ac:#60a5fa;--delay:.40s">
+        <div class="ach-emoji">💻</div>
+        <h3>Competitive Coding</h3>
+        <p>Multiple Competitions</p>
+        <div class="ach-foot"><span class="mono" style="color:#60a5fa">Various Platforms</span><span class="mono muted">2023–25</span></div>
       </div>
     </div>
+  </div>
+</section>
 
-    <p class="footer-made">Made with <span>❤</span> using HTML, CSS & JavaScript</p>
+<!-- ══════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════ -->
+<section id="contact" class="section alt-bg">
+  <div class="container">
+    <div class="section-label mono"><span>07</span> Contact</div>
+    <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
 
-    <hr />
+    <div class="contact-grid">
+      <!-- Left -->
+      <div class="contact-left reveal" data-dir="left">
+        <h3 class="contact-tagline">
+          Let's build<br>
+          <span class="gradient-text">something great</span><br>
+          together.
+        </h3>
+        <p class="contact-quote">"Driven by learning, innovation, and meaningful connections. Let's turn ideas into impact."</p>
+        <div class="contact-links">
+          <a href="https://github.com/dokuparthijoshna-commits" target="_blank" class="contact-link">
+            <i class="fa-brands fa-github"></i>
+            <div><div class="cl-label mono">GitHub</div><div class="cl-val">dokuparthijoshna-commits</div></div>
+          </a>
+          <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank" class="contact-link">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <div><div class="cl-label mono">LinkedIn</div><div class="cl-val">dokuparthijoshna</div></div>
+          </a>
+          <a href="mailto:dokuparthijoshna@gmail.com" class="contact-link">
+            <i class="fa-solid fa-envelope"></i>
+            <div><div class="cl-label mono">Email</div><div class="cl-val">dokuparthijoshna@gmail.com</div></div>
+          </a>
+        </div>
+      </div>
 
-    <p class="footer-tagline">
-      AIML Undergraduate • Full-Stack Development • Problem Solving • Software Engineering
+      <!-- Form -->
+      <div class="contact-form-wrap glass reveal" data-dir="right">
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label mono">Your Name</label>
+              <input type="text" placeholder="Jane Smith" required/>
+            </div>
+            <div class="form-group">
+              <label class="form-label mono">Email Address</label>
+              <input type="email" placeholder="hello@example.com" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label mono">Subject</label>
+            <input type="text" placeholder="Internship Opportunity / Collaboration"/>
+          </div>
+          <div class="form-group">
+            <label class="form-label mono">Message</label>
+            <textarea placeholder="Tell me about your project or idea..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;justify-content:center">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">🚀</div>
+          <h3>Message Sent!</h3>
+          <p>Thank you for reaching out. I'll get back to you soon.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo gradient-text">Joshna Dokuparthi</div>
+    <p class="footer-copy mono">
+      © 2026 · Made with <span style="color:#fb7185">❤</span> · AIML · Full-Stack · Problem Solving
     </p>
-
-    <p class="footer-credit">Design & built by Joshna Dokuparthi</p>
-
+    <div class="footer-socials">
+      <a href="https://github.com/dokuparthijoshna-commits" target="_blank"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/dokuparthijoshna" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:dokuparthijoshna@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+    </div>
   </div>
 </footer>
-    <script src="script.js"></script>
-</body>
 
-</html>                               
+<script src="script.js"></script>
+</body>
+</html>
